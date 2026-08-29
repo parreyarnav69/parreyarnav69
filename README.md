@@ -11,9 +11,9 @@ consumer of multiple forms of media.<br>enjoying films, books, music and games.<
 ![](https://github-readme-stats.shion.dev/api?username=parreyarnav69&theme=dark&hide_border=false&include_all_commits=false&count_private=false)<br/>
 ![](https://streak-stats.demolab.com/?user=parreyarnav69&theme=dark&hide_border=false)<br/>
 ![](https://github-readme-stats.shion.dev/api/top-langs/?username=parreyarnav69&theme=dark&hide_border=false&include_all_commits=false&count_private=false&layout=compact)
+Python, Java, C++
 
 ---
 [![](https://komarev.com/ghpvc/?username=parreyarnav69&icon=2&color=8)](https://visitcount.itsvg.in)
-Python, Java, C++
 
 <!-- Proudly created with GPRM ( https://gprm.itsvg.in ) -->
