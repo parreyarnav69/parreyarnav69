@@ -1,5 +1,8 @@
 # 💫 About Me:
 consumer of multiple forms of media.<br>enjoying films, books, music and games.<br>building fun projects to my liking interests me and also being knowledged about various <br>game development companies and changes in the industry based on graphical factors <br>and performance assets.
+## Arnav Parrey
+
+[[!url_to_be_pasted](https://media.giphy.com/media/v1.Y2lkPTc5MGI3NjExaHUwbWJiaGNxOXQ1OW1odHQ1aDJ4NXU5YXo5MXZ4ZXRndWE1eWw0diZlcD12MV9naWZzX3NlYXJjaCZjdD1n/V4NSR1NG2p0KeJJyr5/giphy.gif)
 
 
 ## 🌐 Socials:
