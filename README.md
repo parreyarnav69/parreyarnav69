@@ -2,8 +2,6 @@
 consumer of multiple forms of media.<br>enjoying films, books, music and games.<br>building fun projects to my liking interests me and also being knowledged about various <br>game development companies and changes in the industry based on graphical factors <br>and performance assets.
 ## Arnav Parrey
 
-[[!url_to_be_pasted](https://media.giphy.com/media/v1.Y2lkPTc5MGI3NjExaHUwbWJiaGNxOXQ1OW1odHQ1aDJ4NXU5YXo5MXZ4ZXRndWE1eWw0diZlcD12MV9naWZzX3NlYXJjaCZjdD1n/V4NSR1NG2p0KeJJyr5/giphy.gif)
-
 
 ## 🌐 Socials:
 [![Discord](https://img.shields.io/badge/Discord-%237289DA.svg?logo=discord&logoColor=white)](https://discord.gg/user/maxception.) [![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white)](https://www.linkedin.com/in/arnav-parrey-5171223a4/) [![Reddit](https://img.shields.io/badge/Reddit-%23FF4500.svg?logo=Reddit&logoColor=white)](https://www.reddit.com/user/maxgraceful/?utm_source=share&utm_medium=web3x&utm_name=web3xcss&utm_term=1&utm_content=share_button) 
